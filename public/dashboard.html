@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control - AutoPartes XYZ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🚗 AutoPartes XYZ</h1>
+            <p>Panel de Control</p>
+        </header>
+
+        <div class="dashboard-box">
+            <div class="user-info">
+                <h2>Bienvenido, <span id="userName"></span></h2>
+                <p>Email: <span id="userEmail"></span></p>
+                <button id="logoutBtn" class="btn btn-secondary">Cerrar Sesión</button>
+            </div>
+
+            <div id="message" class="message hidden"></div>
+
+            <div class="dashboard-content">
+                <h3>Información de tu cuenta</h3>
+                <div class="info-card">
+                    <p><strong>Nombre:</strong> <span id="displayNombre"></span></p>
+                    <p><strong>Teléfono:</strong> <span id="displayTelefono"></span></p>
+                    <p><strong>Dirección:</strong> <span id="displayDireccion"></span></p>
+                </div>
+
+                <div class="features-dashboard">
+                    <h3>Próximamente disponible:</h3>
+                    <ul>
+                        <li>📦 Catálogo de refacciones</li>
+                        <li>🛒 Carrito de compras</li>
+                        <li>📋 Historial de pedidos</li>
+                        <li>📍 Seguimiento de entregas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2026 AutoPartes XYZ</p>
+            <p class="security-badge">🔒 Sesión segura activa</p>
+        </footer>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
